@@ -1,0 +1,70 @@
+"use client"
+import coffee from "../../app/Assests/ui.png"
+import rest from "../../app/Assests/resume.png"
+import scooter from "../../app/Assests/dynamic resume.png"
+import tesla from "../../app/Assests/foodstuck.png"
+// import music from "../../app/Assests/music.jpg"
+
+  
+import { InfiniteMovingCards } from "@/components/ui/infinite-moving-cards"
+
+
+  
+const quotesArray = [
+    {
+        quote: "Foodstuck Website",
+      image : coffee,
+      link : "https://vercel.com/araib-s-projects/hackathon3-tife",
+      
+      
+    },
+    {
+      quote: "Resume Builder",
+    image : rest,
+    link : "https://vercel.com/araib-s-projects/hackathon-milestones",
+    
+    
+  },
+  {
+    quote: "Hackathon/UI",
+  image : tesla,
+  link : "https://vercel.com/araib-s-projects/hackathon-v7og",
+  
+  
+},
+{
+  quote: "DynamicResume",
+image : scooter,
+link : "https://vercel.com/araib-s-projects/hackathon-v7og",
+
+
+},
+  ];
+  
+const TestCards = () => {
+    return (
+        <div className="h-auto w-full bg-black relative flex flex-col items-center justify-center
+        overflow-hidden">
+          <div>
+            <h2 className="text-3xl mt-10 font-bold text-center  z-10 text-white">My Projects</h2>
+            <div className="w-36 h-1 border-b-4 border-yellow-400 
+          mt-2 rounded-2xl md:mt-4 mb-12">
+        </div>
+
+                <div className="flex justify-center w-full overflow-hidden px-4 sm:px-6 lg:px-8 ">
+                    <div className="w-full max-w-6xl">
+                          <InfiniteMovingCards
+                            items={quotesArray}
+                            direction="right"
+                            
+                            
+                          />
+                     </div>
+
+                </div>
+                </div>
+        </div>
+    );
+}
+
+export default TestCards;
